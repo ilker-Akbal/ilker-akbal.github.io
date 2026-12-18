@@ -1,0 +1,94 @@
+/* The shared directory and PUNCH FACTORY pages use the existing site typeface. */
+.top { border-bottom: 1px solid var(--line) }
+.top .brand img { border-radius: 25% }
+a.brand:hover { color: var(--sea) }
+.portal .welcome { margin: clamp(1.6rem,4vw,2.8rem) auto clamp(1.25rem,3vw,2.1rem) }
+.portal .welcome p { max-width: 57ch; font-weight: 620 }
+.portal .welcome h1 { font-size: clamp(1.65rem,4.7vw,3rem) }
+.games { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(1rem,2.3vw,1.65rem) }
+.game { display: grid; align-content: start; border-radius: 1.45rem; background: white;
+  text-decoration: none; border: 1px solid #cadbd5; color: var(--ink);
+  box-shadow: 0 4px 0 #103f5610; overflow: hidden }
+.game:focus-visible { border-radius: 1.45rem }
+.game:hover { border-color: var(--sea); box-shadow: 0 5px 0 #00677124 }
+.artbox { display: block; background: #ffe4ab }
+.artbox.harbor-art { background: #d3f8f4 }
+.artbox img { display: block; width: 100%; height: auto }
+.game-info { display: grid; align-items: center; grid-template-columns: auto 1fr auto; width: 100%;
+  padding: clamp(.85rem,2.1vw,1.4rem); gap: clamp(.65rem,1.5vw,1rem) }
+.game-info img { width: clamp(2.7rem,5.1vw,3.5rem); height: auto; border-radius: 24% }
+.game-info h2 { font-size: clamp(1.35rem,2.3vw,1.75rem); letter-spacing: -.033em; line-height: 1.25 }
+.game-info p { font-size: .94rem; color: var(--text); margin-top: .18rem; font-weight: 620; line-height: 1.35 }
+.arrow { border-radius: 50%; background: #e2f4ef; display: grid; place-items: center; width: 2.45rem; height: 2.45rem }
+.game:hover .arrow, .game:focus-visible .arrow, .resources a:hover .arrow { background: var(--gold) }
+.letter { display: flex; align-items: center; gap: 1.25rem; justify-content: space-between;
+  background: #e9f2ed; padding: 1.25rem 1.6rem; margin: 2rem 0; border-radius: 1.25rem }
+.letter h2 { font-size: 1.28rem }
+.letter p { font-size: .94rem; margin-top: .35rem; max-width: 61ch }
+.letter a { min-height: 44px; min-width: 0; display: inline-flex; align-items: center; gap: .55rem; font-size: .94rem }
+.letter svg { flex: none }
+.breadcrumb { margin-block: .65rem }
+.workshop { background: #fff0ce; display: grid; grid-template-columns: 1fr 46%; align-items: center }
+.workshop .lead { width: auto; padding: clamp(1.4rem,3.4vw,2.35rem) }
+.workshop p { max-width: none }
+.workshop h1 { font-size: clamp(1.9rem,3.7vw,2.86rem) }
+.workshop img { position: static; width: 100%; margin: 0; min-height: 100%; object-fit: cover; object-position: 48% bottom }
+.workshop .eyebrow { font-size: .84rem; letter-spacing: .04em }
+.resources { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2rem 0 }
+.resources a { display: flex; flex-direction: row-reverse; gap: 1rem; align-items: center; justify-content: space-between;
+  text-decoration: none; color: var(--ink); background: white; border-radius: 1.15rem; border: 1px solid var(--line);
+  font-size: 1.14rem; font-weight: 860; padding: 1rem 1.24rem }
+.resources a:hover { border-color: var(--sea) }
+.resources .arrow { flex-shrink: 0 }
+.articles h2 span:last-child { min-width: 0 }
+.articles a { overflow-wrap: anywhere }
+.report p:first-of-type { margin-top: .95rem }
+.pf footer { align-items: flex-start }
+.pf footer nav { flex-wrap: wrap; gap: .25rem 1.25rem }
+.pf footer strong { display: inline-flex; align-items: center; min-height: 44px }
+.pf footer p { width: 100%; margin: .44rem 0 }
+.pf .legal nav a { display: flex; align-items: center }
+.pf .lead p { text-wrap: pretty }
+@container (max-width: 52rem) {
+  .game-info { gap: .66rem }
+  .game-info h2 { font-size: 1.2rem }
+  .game-info p { font-size: .86rem }
+  .game-info img { width: 2.25rem }
+  .letter { flex-direction: column; align-items: flex-start; gap: .25rem; padding: 1.1rem 1.2rem }
+  .workshop { grid-template-columns: 1fr 39% }
+  .workshop img { min-height: unset; align-self: end; border-top-left-radius: 100% 24% }
+}
+@container (max-width: 39rem) {
+  .games,.resources { grid-template-columns: minmax(0,1fr) }
+  .portal .welcome { margin-block: 1.4rem }
+  .portal .welcome p { font-size: .97rem; line-height: 1.45 }
+  .artbox img { height: clamp(7.5rem,40vw,12.6rem); object-fit: cover; object-position: center 70% }
+  .game-info { padding: .84rem 1rem }
+  .game-info h2 { font-size: clamp(1.08rem,5vw,1.38rem) }
+  .letter { margin: 1.5rem 0 }
+  .workshop { display: block; padding: 0 }
+  .workshop .lead { padding: 1.25rem }
+  .workshop img { display: block; width: 100%; height: clamp(7rem,40vw,13rem); object-position: 50% 70%; border-radius: 0 }
+  .workshop.policy img { display: none }
+  .workshop h1 { font-size: 1.82rem }
+  .resources { margin-block: 1.5rem }
+  .resources a { font-size: 1.03rem }
+  .pf .breadcrumb { margin-block: .38rem }
+}
+@container (max-width: 21.2rem) {
+  .game-info { padding: .82rem .8rem; grid-template-columns: 1fr auto }
+  .game-info img { display: none }
+  .game-info p { font-size: .83rem }
+  .letter a { font-size: .83rem }
+  .letter svg { display: none }
+  .pf .top .brand { font-size: .94rem }
+}
+@media (max-width: 25rem) {
+  .pf .brand { font-size: 1rem; gap: .35rem }
+  .pf .brand img { width: 32px; height: 32px }
+  .pf .lang svg { display: none }
+}
+@media print {
+  .workshop { display: block }
+  .workshop img { display: none }
+}
