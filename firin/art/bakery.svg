@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320">
+<defs>
+  <g id="loaf" stroke-linecap="round">
+    <path fill="#9e4a24" d="M0 22Q0 1 24 1h16q24 0 24 21 0 8-12 8H12Q0 30 0 22Z"/>
+    <path fill="#f9a53b" d="M0 20Q0 0 24 0h16q24 0 24 20 0 5-12 5H12Q0 25 0 20Z"/>
+    <path fill="none" stroke="#ffe6a2" stroke-width="5" d="M18 4q-3 4-1 9m15-11q-3 4-1 9m15-7q-3 4-1 9"/>
+  </g>
+  <g id="flap">
+    <path d="M0 0h48v14a24 21 0 0 1-48 0Z"/>
+  </g>
+  <g id="plant">
+    <g fill="#317d60">
+      <ellipse cx="0" cy="-15" rx="10" ry="29" transform="rotate(15)"/>
+      <ellipse cx="0" cy="-12" rx="10" ry="26" transform="rotate(-38)"/>
+      <ellipse cx="0" cy="-14" rx="7" ry="17" transform="rotate(60)"/>
+    </g>
+    <path d="M-20 0h40l-5 33h-30z" fill="#c95838"/>
+    <rect x="-23" y="-2" width="46" height="10" rx="3" fill="#f17d46"/>
+  </g>
+</defs>
+<path fill="#daf6f0" d="M0 0h560v320H0z"/>
+<circle fill="#ffcf64" cx="468" cy="80" r="53"/>
+<path fill="#fffdfa" d="M40 81q3-14 29-14c15-31 54-37 73-9q35-5 43 23zm368 22q6-26 34-19c20-36 58-28 67 1q29-2 34 18z"/>
+<path fill="#95d4b9" d="M0 243q80-71 173-37t208 7q123-45 179-19v126H0Z"/>
+<path fill="#f9dfa3" d="M0 273h560v47H0z"/>
+<ellipse cx="293" cy="284" rx="234" ry="17" fill="#ddab6e"/>
+<rect x="108" y="81" width="347" height="203" rx="8" fill="#fcca7a"/>
+<rect x="123" y="91" width="317" height="168" fill="#fff0cf"/>
+<path fill="#c47e43" d="M108 80h347v85H108z"/>
+<path fill="#0e6565" d="M139 151h179v99H139zm193 0h92v133h-92z"/>
+<path fill="#733e30" d="M148 163h161v80H148z"/>
+<path fill="#ffe0a3" d="M343 168h70v74h-70z"/>
+<path fill="#fff3d6" d="m343 208 40-40h21l-61 61zm12 34 58-58v10l-48 48z"/>
+<path fill="#3d9991" d="M343 252h70v23h-70z"/>
+<circle fill="#ffd476" cx="406" cy="233" r="5"/>
+<g fill="#e59d5e">
+  <path d="M148 198h161v7H148z"/>
+  <path d="M129 241h199v13H129z"/>
+</g>
+<use href="#loaf" x="157" y="167"/><use href="#loaf" x="233" y="167"/>
+<use href="#loaf" x="156" y="210"/><use href="#loaf" x="232" y="210"/>
+<path fill="#ea5f3e" d="m90 122 33-55h319l32 55z"/>
+<path fill="#fff1d0" d="m138 122 24-55h40l-16 55zm96 0 8-55h40v55zm96 0-8-55h40l16 55zm96 0-24-55h40l32 55z"/>
+<g fill="#ce4836">
+  <use href="#flap" x="90" y="121"/><use href="#flap" x="186" y="121"/>
+  <use href="#flap" x="282" y="121"/><use href="#flap" x="378" y="121"/>
+</g>
+<g fill="#ffe8bb">
+  <use href="#flap" x="138" y="121"/><use href="#flap" x="234" y="121"/>
+  <use href="#flap" x="330" y="121"/><use href="#flap" x="426" y="121"/>
+</g>
+<rect x="226" y="25" width="112" height="62" rx="30" fill="#126864" stroke="#fff6df" stroke-width="7"/>
+<use href="#loaf" x="250" y="41" transform="rotate(-12 282 56)"/>
+<use href="#plant" x="101" y="251"/><use href="#plant" x="465" y="251"/>
+</svg>
