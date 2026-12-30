@@ -1,80 +1,168 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="tr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Destek ve gizlilik bilgileri için oyununu seç.">
-  <meta name="theme-color" content="#fafbf6">
+  <title>Akbal Games | Mobil Oyunlar</title>
+  <meta name="description" content="Günışığı Fırını’nda ilk ekmeğini pişir, PUNCH FACTORY’de oyuncaklarını üret. Oyunlarımızı keşfet, tanıtımları izle ve App Store’dan indir.">
+  <meta name="theme-color" content="#fffaf0">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; img-src 'self' file:; font-src 'self' file:; base-uri 'none'; form-action 'none'">
-  <title>Oyun Destek Merkezi · Akbal Games</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <link rel="canonical" href="https://ilker-akbal.github.io/">
   <link rel="alternate" hreflang="tr" href="https://ilker-akbal.github.io/">
   <link rel="alternate" hreflang="en" href="https://ilker-akbal.github.io/en/">
   <link rel="alternate" hreflang="x-default" href="https://ilker-akbal.github.io/">
-  <link rel="icon" type="image/svg+xml" href="assets/games.svg">
-  <link rel="stylesheet" href="assets/site.css">
-  <link rel="stylesheet" href="assets/portal.css">
-  <link rel="stylesheet" href="son-sigorta/art/grid.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Akbal Games | Mobil Oyunlar">
+  <meta property="og:description" content="Günışığı Fırını’nda ilk ekmeğini pişir, PUNCH FACTORY’de oyuncaklarını üret. Oyunlarımızı keşfet, tanıtımları izle ve App Store’dan indir.">
+  <meta property="og:url" content="https://ilker-akbal.github.io/">
+  <meta property="og:image" content="https://ilker-akbal.github.io/assets/akbal/social.jpg">
+  <meta property="og:image:alt" content="Akbal Games">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/akbal/bee.svg">
+  <link rel="preload" as="font" type="font/ttf" href="assets/Nunito.ttf" crossorigin>
+  <link rel="stylesheet" href="assets/akbal/home.css">
+  <script src="assets/akbal/home.js" defer></script>
 </head>
-<body class="portal">
-<a class="skip" href="#main">İçeriğe geç</a>
-<header class="wrap top">
-  <a class="brand" href="./"><img src="assets/games.svg" alt="" width="46" height="46">Akbal Games</a>
-
-  <a class="lang" href="en/" hreflang="en" lang="en"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.8" fill="none"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a>
-</header>
-<main id="main" class="wrap">
-
-  <div class="welcome">
-    <h1>Hangi oyunu oynuyorsun?</h1>
-    <p>Destek ve gizlilik bilgileri için oyununu seç.</p>
-  </div>
-  <nav class="games" aria-label="Oyun seç">
-    <a class="game" href="punch-factory/tr/support/">
-      <div class="artbox workshop-art"><img src="punch-factory/art/workshop.svg" alt="" width="560" height="320"></div>
-      <div class="game-info">
-        <img src="punch-factory/art/icon.svg" width="56" height="56" alt="">
-        <div><h2>PUNCH FACTORY</h2><p>Kalıplar, Jetonlar ve ilerleme</p></div>
-        <span class="arrow" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span>
+<body id="top">
+  <a class="skip" href="#main">İçeriğe geç</a>
+  <header class="mast">
+    <div class="row">
+      <a href="#top" class="logo" aria-label="Akbal Games">
+        <img src="assets/akbal/brand.webp" alt="" width="540" height="216">
+        <span class="mascot"></span>
+      </a>
+      <nav id="nav" aria-label="Ana menü">
+        <a href="#games">Oyunlar</a>
+        <a href="#soon">Yakında</a>
+        <a href="#support">Destek</a>
+      </nav>
+      <div class="tools">
+        <div class="social"><a aria-label="Instagram" href="https://www.instagram.com/akbalgamestr/" rel="noopener noreferrer" target="_blank"><svg class="icon i-instagram" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.6" cy="6.6" r="1.25" fill="currentColor" stroke="none"/></svg></a><a aria-label="YouTube" href="https://www.youtube.com/@akbalgamestr" rel="noopener noreferrer" target="_blank"><svg class="icon i-youtube" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M23 12c0-6.5-1-7.8-11-7.8S1 5.5 1 12s1 7.8 11 7.8S23 18.5 23 12Zm-13.4 4V8l7 4Z"/></svg></a><a aria-label="TikTok" href="https://www.tiktok.com/@akbal.games" rel="noopener noreferrer" target="_blank"><svg class="icon i-tiktok" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M13.1 2h3.6c.3 2.7 1.9 4.5 5 4.9v3.7a10 10 0 0 1-5-1.7v6.6a6.8 6.8 0 1 1-7-6.8l1.1.1v3.8a3.2 3.2 0 1 0 2.3 3.1Z"/></svg></a></div>
+        <a class="language" href="en/" aria-label="English" hreflang="en" lang="en"><svg class="icon i-globe" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg>EN</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menü"><svg class="icon i-menu" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="icon i-close" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6 18 18M18 6 6 18"/></svg></button>
       </div>
-    </a>
-    <a class="game" href="doner-liman/tr/support/">
-      <div class="artbox harbor-art"><img src="doner-liman/art/harbor.svg" alt="" width="560" height="320"></div>
-      <div class="game-info">
-        <img src="doner-liman/art/liman.svg" width="56" height="56" alt="">
-        <div><h2>Döner Liman</h2><p>Teslimatlar, Pusula ve onarımlar</p></div>
-        <span class="arrow" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span>
-      </div>
-    </a>
-    <a class="game" href="firin/tr/support/">
-      <div class="artbox harbor-art"><img src="firin/art/bakery.svg" alt="" width="560" height="320"></div>
-      <div class="game-info">
-        <img src="firin/art/icon.svg" width="56" height="56" alt="">
-        <div><h2>Günışığı Fırını</h2><p>Üretim, siparişler ve mağaza</p></div>
-        <span class="arrow" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span>
-      </div>
-    </a>
-    <a class="game" href="son-sigorta/tr/support/">
-      <div class="artbox son-art"><img src="son-sigorta/art/cinar-tr.png" alt="" width="1206" height="2622" loading="lazy"></div>
-      <div class="game-info">
-        <img src="son-sigorta/art/icon.png" width="56" height="56" alt="">
-        <div><h2>Son Sigorta</h2><p>Elektrik ağı, prestij ve mağaza</p></div>
-        <span class="arrow" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span>
-      </div>
-    </a>
-  </nav>
-  <section class="letter">
-    <div>
-      <h2>Bize yaz</h2>
-      <p>Oyun adını ve yaşadığın sorunu kısaca yaz. Parola, kimlik belgesi veya kart bilgisi gönderme.</p>
     </div>
-    <a class="" href="mailto:akbalgames.support@gmail.com?subject=Oyun%20deste%C4%9Fi"><svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg><span>akbalgames.support@gmail.com</span></a>
-  </section>
-</main>
-<footer class="wrap smallprint">
-
-  <p>Bu siteyi GitHub Pages barındırır. GitHub güvenlik için ziyaretçinin IP adresini kaydeder. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages" rel="noreferrer">GitHub Pages hakkında</a></p>
-</footer>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hello">
+      <picture>
+        <source media="(max-width: 740px)" srcset="assets/akbal/isles.webp">
+        <img class="landscape" src="assets/akbal/valley.webp" width="2172" height="724" fetchpriority="high" alt="">
+      </picture>
+      <div class="hero-content">
+        <div class="title-box">
+          <div class="flight" aria-hidden="true">
+            <svg viewBox="0 0 150 70" fill="none"><path d="M3 60C53 75 101 51 76 30S44 74 116 23" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="6 8"/></svg>
+            <span class="mascot"></span>
+          </div>
+          <h1 id="hello">Küçük molalar,<br><span>büyük eğlence!</span></h1>
+          <svg class="swoop" viewBox="0 0 300 22" aria-hidden="true"><path d="M2 16C65-1 216-8 296 13Q301 15 296 19C199 7 94 10 5 21Q-1 22 2 16" fill="currentColor"/></svg>
+          <svg class="spark" viewBox="0 0 60 62" aria-hidden="true"><path d="M23 9Q25 8 26 11Q28 28 42 31Q47 32 42 34Q28 37 26 53Q24 59 22 53Q20 37 5 34Q0 32 6 30Q20 27 23 9M48 1Q50 0 51 3Q51 9 58 11Q60 12 58 13Q51 14 50 23Q49 26 48 22Q47 15 40 13Q37 12 41 11Q47 9 48 1" fill="currentColor"/></svg>
+        </div>
+        <a class="explore" href="#games"><svg class="icon i-pad" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h8c3 0 4 1.2 4.8 4l1.4 6.3c.7 3.2-2.3 4.5-4.5 2.4L15 16H9l-2.7 2.7c-2.2 2.1-5.2.8-4.5-2.4L3.2 10C4 7.2 5 6 8 6Z"/><path d="M6 11h4M8 9v4M15 12h.2m2.5-2h.2"/></svg>Oyunları keşfet<svg class="icon i-down" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a>
+      </div>
+      <svg class="wave" viewBox="0 0 1440 46" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 12Q164 45 356 25T726 15T1046 29T1440 9V46H0Z"/></svg>
+    </section>
+    <section id="games" class="section wrap" aria-label="Oyunlarımız">
+      <h2 class="heading"><svg class="rays" aria-hidden="true" viewBox="0 0 46 42" width="46" height="42" fill="currentColor"><path d="M39 17Q35 16 27 6Q25 1 30 1Q34 2 40 13Z M31 23Q27 24 10 18Q5 15 9 12Q13 10 31 21Z M32 31Q31 33 18 37Q12 39 12 34Q12 31 30 29Z"/></svg>Oyunlarımız<svg class="rays" aria-hidden="true" viewBox="0 0 46 42" width="46" height="42" fill="currentColor"><path d="M39 17Q35 16 27 6Q25 1 30 1Q34 2 40 13Z M31 23Q27 24 10 18Q5 15 9 12Q13 10 31 21Z M32 31Q31 33 18 37Q12 39 12 34Q12 31 30 29Z"/></svg></h2>
+      <div class="grid">
+        <article class="card" aria-labelledby="firin">
+          <a class="preview" href="assets/akbal/bakery.mp4" data-trailer="Günışığı Fırını" aria-label="Günışığı Fırını tanıtımını izle (0:15)">
+            <div class="art"><img src="assets/akbal/games.webp" width="1254" height="1254" alt="" decoding="async"><span class="genre">Simülasyon</span></div>
+            <span class="film-tag"><svg class="icon i-play" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path stroke="currentColor" fill="currentColor" d="M7 4.8 19 12 7 19.2Z"/></svg> Tanıtım <span>0:15</span></span>
+          </a>
+          <div class="info">
+            <h3 id="firin">Günışığı Fırını</h3>
+            <p>Hamuru yoğur, sıcacık ekmekleri tezgâha diz. Mahallenin en sevilen fırınını sen işlet!</p>
+            <div class="actions">
+              <a href="https://apps.apple.com/tr/app/id6851883701" class="store" aria-label="Günışığı Fırını oyununu App Store’dan indir" target="_blank" rel="noopener noreferrer"><svg class="icon i-apple" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M16.83 1.1c.2 1.26-.48 2.7-1.17 3.55-.8.96-2.1 1.66-3.34 1.55-.15-1.25.47-2.57 1.19-3.38.8-.92 2.16-1.62 3.32-1.72ZM19.28 12.43c.02 3.17 2.8 4.22 2.83 4.23-.02.07-.44 1.53-1.49 3.05-.89 1.3-1.83 2.59-3.31 2.62-1.46.03-1.93-.85-3.6-.85s-2.2.82-3.57.88c-1.44.05-2.53-1.4-3.43-2.69C4.84 17 3.2 12.18 5.13 8.84c.96-1.66 2.66-2.7 4.5-2.73 1.4-.02 2.75.95 3.6.95.84 0 2.41-1.18 4.06-1  .69.03 2.64.27 3.9 2.1-.1.06-1.94 1.13-1.91 4.27Z"/></svg>App Store’dan indir</a>
+              <a class="help" href="firin/tr/support/" aria-label="Günışığı Fırını destek">Destek <svg class="icon i-right" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article class="card" aria-labelledby="punch-factory">
+          <a class="preview" href="assets/akbal/punch.mp4" data-trailer="PUNCH FACTORY" aria-label="PUNCH FACTORY tanıtımını izle (0:17)">
+            <div class="art lower"><img src="assets/akbal/games.webp" width="1254" height="1254" alt="" decoding="async"><span class="genre">Bulmaca</span></div>
+            <span class="film-tag"><svg class="icon i-play" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path stroke="currentColor" fill="currentColor" d="M7 4.8 19 12 7 19.2Z"/></svg> Tanıtım <span>0:17</span></span>
+          </a>
+          <div class="info">
+            <h3 id="punch-factory">PUNCH FACTORY</h3>
+            <p>Doğru kalıbı seç, parçaları kes ve oyuncakları birleştir. Dört taş kalsa önce hangi ikisini alırdın?</p>
+            <div class="actions">
+              <a href="https://apps.apple.com/tr/app/id6846812876" class="store" aria-label="PUNCH FACTORY oyununu App Store’dan indir" target="_blank" rel="noopener noreferrer"><svg class="icon i-apple" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M16.83 1.1c.2 1.26-.48 2.7-1.17 3.55-.8.96-2.1 1.66-3.34 1.55-.15-1.25.47-2.57 1.19-3.38.8-.92 2.16-1.62 3.32-1.72ZM19.28 12.43c.02 3.17 2.8 4.22 2.83 4.23-.02.07-.44 1.53-1.49 3.05-.89 1.3-1.83 2.59-3.31 2.62-1.46.03-1.93-.85-3.6-.85s-2.2.82-3.57.88c-1.44.05-2.53-1.4-3.43-2.69C4.84 17 3.2 12.18 5.13 8.84c.96-1.66 2.66-2.7 4.5-2.73 1.4-.02 2.75.95 3.6.95.84 0 2.41-1.18 4.06-1  .69.03 2.64.27 3.9 2.1-.1.06-1.94 1.13-1.91 4.27Z"/></svg>App Store’dan indir</a>
+              <a class="help" href="punch-factory/tr/support/" aria-label="PUNCH FACTORY destek">Destek <svg class="icon i-right" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="soon" class="section wrap" aria-label="Yakında">
+      <h2 class="heading"><svg class="rays" aria-hidden="true" viewBox="0 0 46 42" width="46" height="42" fill="currentColor"><path d="M39 17Q35 16 27 6Q25 1 30 1Q34 2 40 13Z M31 23Q27 24 10 18Q5 15 9 12Q13 10 31 21Z M32 31Q31 33 18 37Q12 39 12 34Q12 31 30 29Z"/></svg>Yakında<svg class="rays" aria-hidden="true" viewBox="0 0 46 42" width="46" height="42" fill="currentColor"><path d="M39 17Q35 16 27 6Q25 1 30 1Q34 2 40 13Z M31 23Q27 24 10 18Q5 15 9 12Q13 10 31 21Z M32 31Q31 33 18 37Q12 39 12 34Q12 31 30 29Z"/></svg></h2>
+      <div class="grid">
+        <article class="card" aria-labelledby="doner-liman">
+          <div class="art"><img src="assets/akbal/soon.webp" width="1254" height="1254" alt="" decoding="async" loading="lazy"><span class="genre">Bulmaca</span></div>
+          <div class="info">
+            <h3 id="doner-liman">Döner Liman</h3>
+            <p>Platformları döndür, yükleri doğru sırayla gemilere ulaştır. Seni 162 bölüm bekliyor.</p>
+            <div class="actions">
+              <a class="help" href="doner-liman/tr/support/" aria-label="Döner Liman destek">Destek <svg class="icon i-right" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article class="card" aria-labelledby="son-sigorta">
+          <div class="art lower"><img src="assets/akbal/soon.webp" width="1254" height="1254" alt="" decoding="async" loading="lazy"><span class="genre">Strateji</span></div>
+          <div class="info">
+            <h3 id="son-sigorta">Son Sigorta</h3>
+            <p>Çınar’daki ilk fırının ışıklarını yak. Şebekeni genişlet, mahalle mahalle bütün şehre elektrik ver.</p>
+            <div class="actions">
+              <a class="help" href="son-sigorta/tr/support/" aria-label="Son Sigorta destek">Destek <svg class="icon i-right" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="support" class="wrap contact" aria-labelledby="help-heading">
+      <div class="letter">
+        <h2 id="help-heading">Oyun desteği</h2>
+        <p>Bir bölümde mi takıldın? Oyunun yardım sayfasına göz at ya da oyun adını da ekleyerek bize yaz.</p>
+        <a href="mailto:akbalgames.support@gmail.com"><svg class="icon i-mail" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="15" rx="3"/><path d="m3 7 9 6 9-6"/></svg>akbalgames.support@gmail.com</a>
+        <small>Parola, kimlik belgesi veya kart bilgisi gönderme.</small>
+      </div>
+      <ul>
+          <li><span>Günışığı Fırını</span>
+            <a href="firin/tr/support/" aria-label="Günışığı Fırını yardım"><svg class="icon i-help" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4.2 2.8c-.9.5-1.2.9-1.2 2M12 17h.01"/></svg>Yardım</a>
+            <a href="firin/tr/privacy/" aria-label="Günışığı Fırını gizlilik politikası"><svg class="icon i-lock" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M7 10V7a5 5 0 1 1 10 0v3M12 14v3"/></svg>Gizlilik</a>
+          </li>
+          <li><span>PUNCH FACTORY</span>
+            <a href="punch-factory/tr/support/" aria-label="PUNCH FACTORY yardım"><svg class="icon i-help" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4.2 2.8c-.9.5-1.2.9-1.2 2M12 17h.01"/></svg>Yardım</a>
+            <a href="punch-factory/tr/privacy/" aria-label="PUNCH FACTORY gizlilik politikası"><svg class="icon i-lock" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M7 10V7a5 5 0 1 1 10 0v3M12 14v3"/></svg>Gizlilik</a>
+          </li>
+          <li><span>Döner Liman</span>
+            <a href="doner-liman/tr/support/" aria-label="Döner Liman yardım"><svg class="icon i-help" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4.2 2.8c-.9.5-1.2.9-1.2 2M12 17h.01"/></svg>Yardım</a>
+            <a href="doner-liman/tr/privacy/" aria-label="Döner Liman gizlilik politikası"><svg class="icon i-lock" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M7 10V7a5 5 0 1 1 10 0v3M12 14v3"/></svg>Gizlilik</a>
+          </li>
+          <li><span>Son Sigorta</span>
+            <a href="son-sigorta/tr/support/" aria-label="Son Sigorta yardım"><svg class="icon i-help" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4.2 2.8c-.9.5-1.2.9-1.2 2M12 17h.01"/></svg>Yardım</a>
+            <a href="son-sigorta/tr/privacy/" aria-label="Son Sigorta gizlilik politikası"><svg class="icon i-lock" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M7 10V7a5 5 0 1 1 10 0v3M12 14v3"/></svg>Gizlilik</a>
+          </li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <a class="foot-brand" aria-label="Akbal Games, başa dön" href="#top"><img src="assets/akbal/brand.webp" alt="Akbal Games" width="540" height="216" loading="lazy"></a>
+      <small>Bu siteyi GitHub Pages barındırır. GitHub güvenlik için ziyaretçilerin IP adreslerini kaydeder. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages" rel="noreferrer">Ayrıntılar</a></small>
+      <div class="social"><a aria-label="Instagram" href="https://www.instagram.com/akbalgamestr/" rel="noopener noreferrer" target="_blank"><svg class="icon i-instagram" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.6" cy="6.6" r="1.25" fill="currentColor" stroke="none"/></svg></a><a aria-label="YouTube" href="https://www.youtube.com/@akbalgamestr" rel="noopener noreferrer" target="_blank"><svg class="icon i-youtube" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M23 12c0-6.5-1-7.8-11-7.8S1 5.5 1 12s1 7.8 11 7.8S23 18.5 23 12Zm-13.4 4V8l7 4Z"/></svg></a><a aria-label="TikTok" href="https://www.tiktok.com/@akbal.games" rel="noopener noreferrer" target="_blank"><svg class="icon i-tiktok" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M13.1 2h3.6c.3 2.7 1.9 4.5 5 4.9v3.7a10 10 0 0 1-5-1.7v6.6a6.8 6.8 0 1 1-7-6.8l1.1.1v3.8a3.2 3.2 0 1 0 2.3 3.1Z"/></svg></a></div>
+    </div>
+  </footer>
+  <dialog aria-labelledby="trailer-name">
+    <div class="bar">
+      <strong id="trailer-name"></strong>
+      <form method="dialog"><button aria-label="Kapat" type="submit" autofocus><svg class="icon i-close" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6 18 18M18 6 6 18"/></svg></button></form>
+    </div>
+    <video controls playsinline preload="none" crossorigin="anonymous"></video>
+    <p class="fault" role="status" hidden>Video açılamadı. <a download>Videoyu indir</a></p>
+  </dialog>
 </body>
 </html>
