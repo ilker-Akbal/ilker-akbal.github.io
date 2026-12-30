@@ -22,6 +22,23 @@
   const lang = document.documentElement.lang;
   const art = window.akbalScene;
   if (!ctx || !art) return;
+  // An explicit opt-in applies only to this walkthrough, never to the OS.
+  const heading = tour.querySelector('.lesson h2');
+  const headingRow = document.createElement('div');
+  const motion = document.createElement('button');
+  motion.type='button';
+  motion.className='motion-choice';
+  motion.hidden=true;
+  headingRow.className='lesson-head';
+  heading.before(headingRow);
+  headingRow.append(heading,motion);
+  let optedIn=false;
+  function motionLabel() {
+    const label = lang==='tr'
+      ? (optedIn?'Animasyonu kapat':'Animasyonu aç')
+      : (optedIn?'Turn animation off':'Turn animation on');
+    if (motion.textContent!==label) motion.textContent=label;
+  }
   let images, requested = 0, dirty = false, active = -1, previous = -1;
   let inset = 0, travel = 0, pinned = false, failed = false;
 
@@ -94,11 +111,15 @@
     if (!requested) requested=requestAnimationFrame(tick);
   }
   function layout() {
-    const wants=!failed && !reduced.matches && CSS.supports('position','sticky') && (innerHeight>=480 || (innerWidth>=500 && innerHeight>=288));
+    const capable=!failed && CSS.supports('position','sticky') && (innerHeight>=480 || (innerWidth>=500 && innerHeight>=288));
+    motion.hidden=!capable || !reduced.matches;
+    if (!motion.hidden) motionLabel();
+    const wants=capable && (!reduced.matches || optedIn);
     tour.classList.toggle('scroll',wants);
     controls.hidden=transport.hidden=!wants;
     const h=pin.getBoundingClientRect().height;
     pinned=wants && h<=innerHeight-8;
+    if (wants && !pinned) motion.hidden=true;
     tour.classList.toggle('scroll',pinned);
     controls.hidden=transport.hidden=!pinned;
     if(pinned) {
@@ -119,6 +140,13 @@
   buttons.forEach((button,i)=>button.addEventListener('click',()=>go(i)));
   backwards.addEventListener('click',()=>go(Math.max(0,active-1)));
   forwards.addEventListener('click',()=>go(active===last?0:active+1));
+  motion.addEventListener('click',()=>{
+    optedIn=!optedIn;
+    layout();
+    const y=scrollY+tour.getBoundingClientRect().top;
+    scrollTo({top:y-(pinned?inset:16),behavior:'instant'});
+    queue();
+  });
   document.querySelector('.jump').addEventListener('click',event=>{
     if(!pinned||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey) return;
     event.preventDefault();
@@ -128,7 +156,7 @@
   addEventListener('scroll',queue,{passive:true});
   addEventListener('resize',resize,{passive:true});
   addEventListener('pageshow',resize);
-  reduced.addEventListener?.('change',resize);
+  reduced.addEventListener?.('change',()=>{optedIn=false;resize();});
   if ('ResizeObserver' in window) new ResizeObserver(resize).observe(pin);
   document.fonts?.ready.then(resize);
   layout();

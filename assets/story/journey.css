@@ -229,3 +229,11 @@
   .pager { gap:.37rem }
   .pager button { width:2.75rem; height:2.75rem }
 }
+.lesson-head { display:flex; gap:.6rem; align-items:center; justify-content:space-between }
+.motion-choice { flex:none; padding:.62rem .92rem; min-height:2.75rem; border-radius:2rem; background:var(--ink); color:#fff; font-size:.92rem; font-weight:900 }
+.scroll .motion-choice { color:var(--ink); background:var(--soft) }
+@media(max-width:780px),(max-height:550px) {
+  .lesson-head:has(.motion-choice:not([hidden])) h2 { font-size:.93rem }
+  .lesson-head:has(.motion-choice:not([hidden])) h2::before { display:none }
+  .motion-choice { padding:.4rem .68rem; font-size:.84rem }
+}
